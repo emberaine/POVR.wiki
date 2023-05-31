@@ -1,4 +1,4 @@
-# There are many different editions of POVR.
+# The editions of POVR
 
 ### POVR Creators
 Made with easy functionality for customizing POVR. Any version over POVR V4 is using the Creator system.
