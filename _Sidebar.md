@@ -1,0 +1,1 @@
+_The POVR Menu is NOT a finished project. The only version of POVR that is currently supported and documented for is always the newest version. Feel free to use older versions, but any issues you may have will have a harder time being answered._
