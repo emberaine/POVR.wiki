@@ -2,7 +2,7 @@
 
 ### Screenmode
 
-To setup the POVR menu, we first need to access the calibration menu. There are 3 ways to do this.
+To setup the POVR menu, we first need to access the calibration menu. There are 4 ways to do this.
 
 **Item method**
 
@@ -15,7 +15,7 @@ To setup the POVR menu, we first need to access the calibration menu. There are 
 
 Some versions of POVR have a way to open the menu manually, and if you open the debug menu in POVR Business, you can trigger the main menu from inside the debug menu.
 
-**One hand method**
+**One hand method** _RECOMMENDED_
 
 Put one hand in front of you as high as you can, and look up. This will trigger the menu, and works on all platforms.
 
