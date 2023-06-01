@@ -9,7 +9,6 @@ To setup the POVR menu, we first need to access the calibration menu. There are 
 - Spawn the menu
 - Spawn a basketball
 - Throw the basketball until it opens the menu
-- Go to step 2
 
 **Manual method**
 
