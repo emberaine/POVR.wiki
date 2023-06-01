@@ -1,5 +1,13 @@
 # Setup
 
+### Getting POVR
+
+Get POVR by [visiting this room](https://rec.net/d/room/POVR-Menu) and clicking play
+
+Then, go into rec room, and it will automatically spawn you into a room.
+
+From there, go to downloads, find your edition, and get the invention
+
 ### Screenmode
 
 To setup the POVR menu, we first need to access the calibration menu. There are 4 ways to do this.
