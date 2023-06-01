@@ -4,6 +4,17 @@
 
 ### VR
 
+- Spawn the POVR Chip
+- T pose to open the menu in your watch (or if your POVR Chip has a button, use that)
+
+Finding the calibration menu may be hand to find, depending on your version.
+
+For business, find a "calibrate T-Pose" option in the debug menu
+
+For moderation, "calibrate T-Pose" should be in the list you see when opening the menu
+
+For creators, find "calibrate T-Pose" in legacy tools
+
 # Menu Help
 
 If your POVR Menu is not working, please follow these troubleshooting steps:
