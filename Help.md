@@ -2,6 +2,35 @@
 
 ### Screenmode
 
+To setup the POVR menu, we first need to access the calibration menu. There are 3 ways to do this.
+
+Item method
+
+- Spawn the menu
+- Spawn a basketball
+- Throw the basketball until it opens the menu
+- Go to step 2
+
+Manual method
+
+Some versions of POVR have a way to open the menu manually, and if you open the debug menu in POVR Business, you can trigger the main menu from inside the debug menu.
+
+One hand method
+
+Put one hand in front of you as high as you can, and look up. This will trigger the menu, and works on all platforms.
+
+Dual hand method
+
+Put both hands at the edges of your screen, and the menu should open. This only works on console.
+
+Finding the calibration menu may be hand to find, depending on your version.
+
+For business, find a "calibrate T-Pose" option in the debug menu
+
+For moderation, "calibrate T-Pose" should be in the list you see when opening the menu
+
+For creators, find "calibrate T-Pose" in legacy tools
+
 ### VR
 
 - Spawn the POVR Chip
