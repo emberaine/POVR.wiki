@@ -1,9 +1,14 @@
 # Versions
 
+## Supported POVR Versions
+
+### POVR Blend
+A brand new version of POVR, rebuilt from the ground up, with a modular design that auto detects new modules as they are added to the map.
+
 ## Deprecated POVR Versions
 
 ### POVR Creators
-Made with easy functionality for customizing POVR. Any version over POVR V5 is using the Creator system.
+Made with easy functionality for customizing POVR. Any version over POVR V5 (THAT IS NOT BLEND) is using the Creator system.
 
 _POVR Creators includes POVR Moderation tools, but these tools can be removed easily._
 
@@ -14,7 +19,7 @@ Made to function only as a moderation menu. Additional features can be added, bu
 This version of POVR is completely stripped down to its core, and menus are made manually. This is very versatile for those who want POVR, but want or need specific tools for their projects. In addition, this core is still compatible with all POVR Modules, and includes extra debugging tools. POVR Business is a static build, and only has one version.
 
 
-# Use Cases
+### (OLD) Use Cases
 
 
 Each version of POVR is used for something different, and if you cant decide which to use, this may help.
