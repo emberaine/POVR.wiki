@@ -12,10 +12,6 @@ POVR is made using a private invention, which you can look inside of and edit, b
 
 Since the POVR Module template is meant to be easily modified and republished, you can republish and edit it however you want.
 
-### POVR Fushia
-
-Fushia uses an advanced key system, and has additional features on top of regular POVR, and therefore cannot be edited or republished.
-
 # Community modules and business modules
 
 These types of modules are not made by POVR, and therefore, have their own copyright and policy.
