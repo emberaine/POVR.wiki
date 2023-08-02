@@ -20,7 +20,7 @@ To setup the POVR menu, we first need to access the calibration menu. There are 
 
 **Manual method**
 
-Some versions of POVR have a way to open the menu manually, and if you open the debug menu in POVR Business, you can trigger the main menu from inside the debug menu.
+Some versions of POVR have a way to open the menu manually, and if you open the recovery menu in POVR Blend, you can trigger the main menu from inside the recovery menu.
 
 **One hand method** _RECOMMENDED_
 
