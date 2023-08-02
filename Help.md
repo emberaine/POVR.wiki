@@ -67,8 +67,10 @@ If you have multiple POVR chips spawned, that may cause issues with the POVR Men
 
 If you have not run setup yet, that may be the cause of your issues. Search this wiki for “Setup” and choose the platform you are on.
 
-Keep in mind that your arm length is not saved when you leave and join back.
-
 - Check your network heat
 
 If your network heat reaches 100%, The POVR menu may begin to bug out or stop functioning until network heat returns to normal.
+
+# Updating POVR
+
+Having bugs or issues with your older version of POVR (or think the new features are really cool) and want to update? Well, this process has been made easier than ever with POVR Blend! Just go to the [POVR Download room](https://rec.net/d/room/POVR-Menu) and get the newest version of POVR, delete the old version in your room, and spawn in the new version! Your modules should be up and running in no time!
