@@ -72,3 +72,7 @@ If you have not run setup yet, that may be the cause of your issues. Search this
 - Check your network heat
 
 If your network heat reaches 100%, The POVR menu may begin to bug out or stop functioning until network heat returns to normal.
+
+# Sending feedback
+
+If none of these have fixed your issues, or your bug is not addressed in this page, submit an issue via github, and I will read it as soon as I can.
