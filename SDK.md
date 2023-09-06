@@ -1,4 +1,1 @@
-# Making modules for Blend
-![Screenshot 2023-08-02 140842](https://github.com/PrimeOnVR/POVR/assets/120683059/b5cbb937-2834-4a9f-910b-d4543ae3fd61)
-
-To make a module for POVR Blend, these circuits (except the subtitle) are REQUIRED. Remember to reference the same name in the module call back and module run call. If you want the module to appear only to certain players, you can attach a conditional chip to the module call back. Also, make sure the module call back is local, as the entire module request and calling system runs locally. From there, you can replace the subtitle with your menu or feature using circuits, or even make one module have multiple entries in the POVR Menu. You can use the module template to make this experience easier, but if you want to make paid modules, you have to start from scratch.
+# Making modules for POVR
